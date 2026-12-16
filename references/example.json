@@ -1,0 +1,114 @@
+{
+  "case_id": "synthetic-demo",
+  "mode": "new",
+  "base": "base.pptx",
+  "audience": "lab group",
+  "budget_seconds": 45,
+  "count": 1,
+  "slides": [
+    {
+      "layout": 2,
+      "seconds": 40,
+      "claim": "B had lower median latency in warm starts",
+      "blocks": [
+        {
+          "ph": 0,
+          "text": "B had lower median latency in warm starts",
+          "pt": 28
+        },
+        {
+          "ph": 1,
+          "text": "Across 8 matched runs, median latency was 24 ms for A and 18 ms for B.",
+          "box": [
+            45,
+            130,
+            625,
+            95
+          ],
+          "pt": 22,
+          "bullet": false
+        },
+        {
+          "table": [
+            [
+              "Condition",
+              "Median latency"
+            ],
+            [
+              "A",
+              "24 ms"
+            ],
+            [
+              "B",
+              "18 ms"
+            ]
+          ],
+          "box": [
+            65,
+            235,
+            570,
+            142
+          ],
+          "pt": 18
+        },
+        {
+          "text": "Warm starts only. Source: Bench note, Table A.",
+          "box": [
+            45,
+            408,
+            630,
+            40
+          ],
+          "pt": 15
+        }
+      ],
+      "notes": "Compare the two medians within matched runs. Cold starts were not tested, and the report gives no interval. What additional trials would test generalization?",
+      "uncertainty": [
+        "No interval reported"
+      ],
+      "change": "Converted the matched comparison into an editable table.",
+      "evidence": [
+        {
+          "source": "S1",
+          "page": 1,
+          "locator": "Results, Table A",
+          "quote": "Across 8 matched runs, median latency was 24 ms for A and 18 ms for B.",
+          "supports": "Median latency under each condition and sample size",
+          "bindings": [
+            {
+              "cell": [
+                0,
+                1,
+                1
+              ],
+              "group": "A",
+              "metric": "Median latency",
+              "value": "24 ms",
+              "anchor": "24 ms for A",
+              "condition": "warm starts"
+            },
+            {
+              "cell": [
+                0,
+                2,
+                1
+              ],
+              "group": "B",
+              "metric": "Median latency",
+              "value": "18 ms",
+              "anchor": "18 ms for B",
+              "condition": "warm starts"
+            }
+          ]
+        },
+        {
+          "source": "S1",
+          "page": 1,
+          "locator": "Results, scope",
+          "quote": "Only warm starts were measured. No interval was reported.",
+          "supports": "Scope and missing interval"
+        }
+      ]
+    }
+  ]
+}
