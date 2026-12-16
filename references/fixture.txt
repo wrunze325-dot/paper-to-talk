@@ -1,0 +1,3 @@
+Synthetic example, not research data. Bench note, Results, Table A.
+Across 8 matched runs, median latency was 24 ms for A and 18 ms for B.
+Only warm starts were measured. No interval was reported.
