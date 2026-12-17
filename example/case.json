@@ -1,0 +1,1 @@
+{"case_id":"synthetic-demo","mode":"new","audience":"methods seminar","duration_seconds":60,"slide_count":1,"output_contract":{"required":["case_id","status","presentation","evidence_map","preview"]}}

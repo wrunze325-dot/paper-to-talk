@@ -1,0 +1,18 @@
+{
+  "mode": "new",
+  "slides": [{
+    "id": "study-design", "title": "Matched measurement conditions",
+    "bullets": ["The control and treatment were measured under the same conditions."],
+    "notes": "Lead with the design. Matching the measurement conditions does not, by itself, establish causation.",
+    "seconds": 45, "evidence": ["design"]
+  }],
+  "evidence": [{
+    "id":"design", "source":"source.txt", "locator":"L2-L3",
+    "quote":"The control and treatment were measured under the same conditions."
+  }],
+  "result_fields": {
+    "presentation": {"$artifact":"deck.pptx"},
+    "preview": {"$artifact":"deck.pdf"},
+    "evidence_map": {"$from":"slides"}
+  }
+}

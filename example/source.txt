@@ -1,0 +1,3 @@
+Synthetic example, not an official case.
+The control and treatment were measured under the same conditions.
+The mock report does not establish a causal effect.
